@@ -81,7 +81,7 @@ output_description = st.text_area(
 # -------------------------------------------------
 # Prediction
 # -------------------------------------------------
-if st.button("🔍 Predict Difficulty"):
+if st.button("Predict Difficulty"):
     if description.strip() == "":
         st.warning("Please enter at least the problem description.")
     else:
